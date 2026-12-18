@@ -1,6 +1,8 @@
 # Hi, I'm Fulong 👋
 
-📍 **Cardiff, UK** | ⚡ **Power Electronics** | 🎓 **Ph.D.** | 🤖 **AI-assisted Design** | 🚀 **Founder @ AIPE Labs**
+📍 **Cardiff, UK** | ⚡ **Power Electronics** | 🎓 **Ph.D.** | 🤖 **AI-assisted Design** | 🚀 **Founder @ [AIPE Labs](https://github.com/AIPE-Labs)**
+
+I design power converters and study how they behave in DC microgrids. At [AIPE Labs](https://aipel.co.uk/), I build open tools that help engineers and AI agents trace design decisions back to component measurements and simulation results.
 
 ![Power Electronics](https://img.shields.io/badge/Power_Electronics-FF6F00?style=flat-square&logoColor=white)
 ![Converter Design](https://img.shields.io/badge/Converter_Design-E65100?style=flat-square&logoColor=white)
@@ -14,83 +16,33 @@
 
 > Energy helps humanity enter a Type I civilisation.
 
-## Spirit Connect
+## AIPE Labs · AI for Power Engineering
 
-```mermaid
----
-config:
-  look: classic
-  flowchart:
-    minNodeWidth: 0
----
-flowchart LR
-    FANTASY(("Fantasy"))
-    SC(("Spirit Connect"))
-    AIPE(("AIPE Labs"))
-    ACADEMY(("Academy"))
+The core engineering repositories now live in the **[AIPE-Labs organisation](https://github.com/AIPE-Labs)**.
 
-    FANTASY --- SC
-    SC --- AIPE
-    SC --- ACADEMY
+- **Try a design** · Follow the [10 kW dual-active-bridge example](https://github.com/AIPE-Labs/AIPE-Workflows) from electrical calculations to PCB design.
+- **Explore component data** · Browse [semiconductor characteristics](https://github.com/AIPE-Labs/AIPE-Semiconductor-Database) and [magnetic materials, cores and loss measurements](https://github.com/AIPE-Labs/AIPE-Magnetics-Database).
+- **Run a tool** · See the [installation and test instructions](https://aipel.co.uk/start/) or check the [release registry](https://github.com/AIPE-Labs/AIPE-Registry).
 
-    linkStyle 0,1,2 stroke:#2EBCFE,stroke-width:2px;
+## Personal projects
 
-    classDef brand fill:#2EBCFE,stroke:#2EBCFE,stroke-width:2px,color:#ffffff;
-    classDef lab fill:#2EBCFE,stroke:#2EBCFE,stroke-width:2px,color:#ffffff;
-    classDef story fill:#1C7198,stroke:#1C7198,stroke-width:2px,color:#ffffff;
-    classDef academy fill:#2EBCFE,stroke:#2EBCFE,stroke-width:2px,color:#ffffff;
+### Aion
 
-    class SC brand;
-    class AIPE lab;
-    class FANTASY story;
-    class ACADEMY academy;
-```
+- [Aion Presence](https://github.com/FulongLi/Aion-Presence-Plugin) and [Aion Presence Realtime](https://github.com/FulongLi/Aion-Presence-Realtime) give Codex and a voice assistant a shared visual interface made of moving particles.
+- [Aion PFI](https://github.com/FulongLi/Aion-PFI) explores how an ESP32-S3 can sense movement through changes in Wi-Fi signals.
 
-* 🌐 **[Spirit Connect](https://spiritconnect.co.uk/)** - Main brand and landing page for my connected research, design, and creative work
-  * 🧠 **[AIPE Labs](https://aipel.co.uk/)** - AI-assisted power electronics, power devices, design tools, and engineering agents
-  * ✍️ **[Fantasy](https://fulongli.github.io/Spirit-Connect-Fantasy/)** - Fiction, worldbuilding, and long-form creative projects
-  * 🎓 **[Academy](https://github.com/FulongLi/AIPE-Academy)** - Open, AI-guided power engineering learning resources
+### Research and education
 
-## AIPE Ecosystem — AI for Power Engineering
+- [AIPE Academy](https://github.com/FulongLi/AIPE-Academy) offers power engineering lessons and reproducible Python labs.
+- [AIPE Sketcher](https://github.com/FulongLi/AIPE-Sketcher) draws circuit schematics. [IEEE Paper Agent](https://github.com/FulongLi/AIPE-IEEE-Paper-Agent) helps prepare and check manuscripts.
+- My hardware and modelling projects include [MOSFET loss models](https://github.com/FulongLi/AIPE-MOSFET-ANN-Modelling), [PCB Rogowski coils](https://github.com/FulongLi/PCB-Rogowski-Coil) and a [DC microgrid test bench](https://github.com/FulongLi/DCMicrogridTestBench).
 
-**AIPE** is the engineering ecosystem I am building to connect power-electronics data, analytical models, simulation, design automation, research, and education. The current focus is a shared **Engineering State** and executable, evidence-linked workflows: specialist tools exchange explicit inputs, assumptions, results, and provenance through a coordinated design process.
+### Writing and worldbuilding
 
-**Start here:** [AIPE Labs](https://aipel.co.uk/) · [Capability index](https://github.com/FulongLi/AIPE-Registry/blob/main/generated/aipe.md) · [Engineering workflows](https://github.com/FulongLi/AIPE-Workflows) · [Browse AIPE repositories](https://github.com/FulongLi?tab=repositories&q=AIPE)
+I publish fiction and worldbuilding projects through [Spirit Connect Fantasy](https://fulongli.github.io/Spirit-Connect-Fantasy/). [Grand Dreams](https://github.com/FulongLi/Grand-Dreams) is my collection of first-person dream journals in Chinese, which I draw on when writing fiction.
 
-### Shared Infrastructure
-
-- **[AIPE-Core](https://github.com/FulongLi/AIPE-Core)** — Engineering State schemas, SI-unit and evidence conventions, and interoperability contracts.
-- **[AIPE-Registry](https://github.com/FulongLi/AIPE-Registry)** — Validates repository capability manifests and generates a discoverable index of tools, dependencies, and integration maturity.
-- **[AIPE-Workflows](https://github.com/FulongLi/AIPE-Workflows)** — Coordinates specialist tools through reproducible task graphs, checkpoints, verification gates, feedback iterations, and review packages.
-- **[AIPE-Doc](https://github.com/FulongLi/AIPE-Doc)** — English and Chinese HTML document and slide templates, browser PDF export, and the presentation layer for engineering review reports.
-
-### Engineering Data, Models & Design
-
-- **[AIPE-Semiconductor-Database](https://github.com/FulongLi/AIPE-Semiconductor-Database)** — Versioned device data, manufacturer-model imports, evidence lineage, device screening, loss evaluation, and measurement-request interfaces.
-- **[AIPE-Magnetics-Database](https://github.com/FulongLi/AIPE-Magnetics-Database)** — Magnetic data and loss models, waveform-informed inductor and transformer design, and verification evidence.
-- **[AIPE-Electrical-Design](https://github.com/FulongLi/AIPE-Electrical-Design)** — Analytical converter models, single-phase-shift DAB analysis, and DC–DC sizing; successor to the former Design Agent's electrical calculations.
-- **[AIPE-Thermal-Design](https://github.com/FulongLi/AIPE-Thermal-Design)** — Heat-sink models, thermal networks, electrothermal iteration, cooling-concept comparison, and Pareto screening.
-- **[AIPE-Converter-Optimisation-Agent](https://github.com/FulongLi/AIPE-Converter-Optimisation-Agent)** — Multi-objective loss/volume optimisation and neural-network surrogate modelling for a buck-type inverter.
-- **[AIPE-MOSFET-ANN-Modelling](https://github.com/FulongLi/AIPE-MOSFET-ANN-Modelling)** — Neural-network models for MOSFET conduction, switching losses, and thermal impedance.
-
-### Simulation, Schematics, CAD & PCB
-
-- **[AIPE-Simulation-Skills](https://github.com/FulongLi/AIPE-Simulation-Skills)** — Agent workflows plus executable ngspice DAB simulations, waveform analysis, and a host-side control baseline; open-source tools are the default path.
-- **[AIPE-Field-Simulation](https://github.com/FulongLi/AIPE-Field-Simulation)** — Gmsh/Elmer finite-element workflows for thermal and electromagnetic analysis, with analytical benchmarks and mesh-convergence records.
-- **[AIPE-Sketcher](https://github.com/FulongLi/AIPE-Sketcher)** — Circuit descriptions and Engineering State inputs to SVG schematics, with connectivity validation and provenance.
-- **[AIPE-CAD-Agent](https://github.com/FulongLi/AIPE-CAD-Agent)** — Parametric FreeCAD geometry for transformers, cooling, and converter assemblies, with STEP export and interference/clearance review.
-- **[AIPE-PCB-Agent](https://github.com/FulongLi/AIPE-PCB-Agent)** — Requirements to KiCad schematics, board placement/routing, native ERC/DRC checks, and exports; SiC buck and three-board DAB examples.
-
-### Research, Learning & References
-
-- **[AIPE-IEEE-Paper-Agent](https://github.com/FulongLi/AIPE-IEEE-Paper-Agent)** — Evidence-linked paper planning, IEEE venue-specific LaTeX workspaces, and citation/manuscript audits.
-- **[AIPE-Academy](https://github.com/FulongLi/AIPE-Academy)** — AI-guided learning across foundations, power electronics, power systems, and renewable energy, with reproducible Python labs and agent interfaces.
-- **[AIPE-Solid-State-Transformer](https://github.com/FulongLi/AIPE-Solid-State-Transformer)** — Solid-state transformer design and simulation references.
-- **[Inductor Design Examples](https://github.com/FulongLi/AIPE-Magnetics-Agnet-Inductor-Design-Example)** — Magnetic-component drawings and reference examples.
-
-*AIPE project snapshot: 28 October 2026. Individual repositories document their current maturity, validation evidence, and licences.*
-
-## Other Projects
+<details>
+<summary>More projects and community resources</summary>
 
 ### Sites & Platforms
 
@@ -98,11 +50,6 @@ flowchart LR
 - **[Personal Website](https://fulongli.github.io/)** — Academic and professional profile.
 - **[spiritconnect.github.io](https://github.com/FulongLi/spiritconnect.github.io)** — Spirit Connect website source.
 - **[Spirit-Connect-Technology](https://github.com/FulongLi/Spirit-Connect-Technology)** — Technology projects and prototypes.
-
-### Aion & Intelligent Presence
-
-- **[Aion-Presence-Plugin](https://github.com/FulongLi/Aion-Presence-Plugin)** — Visual presence and interactive presentation layer for Codex.
-- **[SCF-Presence-Realtime](https://github.com/FulongLi/SCF-Presence-Realtime)** — Realtime voice-driven AI presence with visual expression.
 
 ### Power Electronics & Energy Systems
 
@@ -113,7 +60,7 @@ flowchart LR
 - **[IsolatedCoverters](https://github.com/FulongLi/IsolatedCoverters)** / **[NonisolatedCoverters](https://github.com/FulongLi/NonisolatedCoverters)** — Converter topology references.
 - **[DCMicrogridTestBench](https://github.com/FulongLi/DCMicrogridTestBench)** / **[WirelessPowerTransferTestBench](https://github.com/FulongLi/WirelessPowerTransferTestBench)** — Hardware test benches.
 - **[PCB-Rogowski-Coil](https://github.com/FulongLi/PCB-Rogowski-Coil)** / **[Magnetics-PCBCurrentTransformerTransducer](https://github.com/FulongLi/Magnetics-PCBCurrentTransformerTransducer)** — Current-sensing hardware.
-- **[HeatSinkOptimisation](https://github.com/FulongLi/HeatSinkOptimisation)** — Heat-sink thermal optimisation.
+- **[Thermal design](https://github.com/AIPE-Labs/AIPE-Thermal-Design)** — Heat-sink and junction temperature modelling.
 - **[PowerElectronicsDeviceLibrary](https://github.com/FulongLi/PowerElectronicsDeviceLibrary)** — Power semiconductor reference library.
 
 ### Creative Projects & Experiments
@@ -127,6 +74,8 @@ flowchart LR
 
 - **[awesome-open-source-power-electronics](https://github.com/FulongLi/awesome-open-source-power-electronics)** — Curated open-source power electronics resources.
 - **[PowerVision](https://github.com/FulongLi/PowerVision)** / **[transistordatabase](https://github.com/FulongLi/transistordatabase)** / **[magnetchallenge](https://github.com/FulongLi/magnetchallenge)** — Forked research and tooling resources.
+
+</details>
 
 ## Useful Tools for PE Engineers
 
