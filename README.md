@@ -39,7 +39,7 @@ The core engineering repositories now live in the **[AIPE-Labs organisation](htt
 
 ### Writing and worldbuilding
 
-I publish fiction and worldbuilding projects through [Spirit Connect Fantasy](https://fulongli.github.io/Spirit-Connect-Fantasy/). [Grand Dreams](https://github.com/FulongLi/Spirit-Connect-Fantasy/tree/main/grand-dreams) is the project’s archive of my dreams, recorded in Chinese. Some of these dreams become stories.
+I publish fiction and worldbuilding projects through [Spirit Connect Fantasy](https://fulongli.github.io/Spirit-Connect-Fantasy/). [Grand Dreams](https://fulongli.github.io/Spirit-Connect-Fantasy/#grand-dreams) is the project’s archive of my dreams, recorded in Chinese. Some of these dreams become stories.
 
 <details>
 <summary>More projects and community resources</summary>
